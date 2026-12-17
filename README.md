@@ -77,13 +77,14 @@ npm run build
 pwd
 ```
 
-`pwd` prints the project's full path. Go to the folder where you use Claude Code and add the server, with that path in place of `/full/path/to/cyber-essentials-mcp`:
+`pwd` prints the project's full path. Copy it. Then go to the folder where you use Claude Code and add the server from there, with that path in place of `/full/path/to/cyber-essentials-mcp`:
 
 ```bash
+cd /path/to/your/folder
 claude mcp add --scope project cyber-essentials -- node /full/path/to/cyber-essentials-mcp/dist/stdio.js
 ```
 
-Start `claude` in that folder and approve the server when it asks. Then try: "Our CRM charges extra for MFA so we left it off. Is that a problem for Cyber Essentials?"
+This saves the setting in a `.mcp.json` file there. The path in it only works on your computer, so don't share that file. Start `claude` in that folder and approve the server when it asks. Then try: "Our CRM charges extra for MFA so we left it off. Is that a problem for Cyber Essentials?"
 
 To have it in every folder, use `--scope user` in place of `--scope project`. Other apps that support MCP can run the same `node` command.
 

@@ -1,0 +1,30 @@
+{
+  "note": "Written before the server existed. Keys come from IASME's published guidance, not from this project. Scenarios are our own wording.",
+  "sources": {
+    "booklet": "IASME Cyber Essentials question set booklet (Danzell), version 16.3, May 2026: https://iasme.co.uk/wp-content/uploads/sites/2/confluence/2653028559/CE-2026_Danzell-Question-Set-v16-3.pdf",
+    "update": "IASME, Important Update: Changes to Cyber Essentials for April 2026: https://iasme.co.uk/articles/important-update-changes-to-cyber-essentials-for-april-2026/",
+    "absent": "Checked by text search of the NCSC v3.3 PDF: the topic is not addressed."
+  },
+  "questions": [
+    {"id":"Q01","q":"Our CRM only offers MFA as a paid add-on. We decided not to buy it, so nobody uses MFA on it.","verdict":"not_ok","automatic_fail":true,"key":"update: MFA section; booklet A7.15"},
+    {"id":"Q02","q":"Our Microsoft 365 administrators all use MFA, but ordinary staff log in with a 14-character password only.","verdict":"not_ok","automatic_fail":true,"key":"booklet A7.17"},
+    {"id":"Q03","q":"We left our company LinkedIn and Facebook accounts out of the assessment because social media is not a cloud service.","verdict":"not_ok","automatic_fail":false,"key":"booklet A2.9"},
+    {"id":"Q04","q":"We install critical Windows security updates once a month, so some go on about 30 days after release.","verdict":"not_ok","automatic_fail":true,"key":"booklet A6.4"},
+    {"id":"Q05","q":"All our laptops are patched within a week, but a critical firmware update for our office router was installed 20 days after release.","verdict":"not_ok","automatic_fail":true,"key":"booklet A6.4"},
+    {"id":"Q06","q":"We install all critical and high-risk security updates within 14 days, but we have held back an optional Windows feature update for two months.","verdict":"ok","automatic_fail":false,"key":"booklet A6.4"},
+    {"id":"Q07","q":"It is December 2026. Two of our in-scope laptops run Windows 10 and we have not joined any Extended Security Updates programme.","verdict":"not_ok","automatic_fail":false,"key":"booklet A2.6, A6.1"},
+    {"id":"Q08","q":"One workshop machine needs unsupported software. We put it on its own VLAN, blocked all traffic to and from the internet, and declared it out of scope.","verdict":"ok","automatic_fail":false,"key":"booklet A6.7"},
+    {"id":"Q09","q":"One workshop machine runs unsupported software on its own VLAN. It still has internet access, and we are applying for whole-organisation certification.","verdict":"not_ok","automatic_fail":false,"key":"booklet A6.7"},
+    {"id":"Q10","q":"A home worker uses the router their own broadband company gave them and never changed its password. Their work laptop has its software firewall on.","verdict":"ok","automatic_fail":false,"key":"booklet A4.2.1, A2.5"},
+    {"id":"Q11","q":"Our office router came with a unique admin password printed on its sticker. Because it is unique we kept it, and remote administration is switched on.","verdict":"not_ok","automatic_fail":false,"key":"booklet A4.2"},
+    {"id":"Q12","q":"Staff unlock their work phones with a 6-digit PIN. The PIN only unlocks the phone, and work apps ask for a separate login.","verdict":"ok","automatic_fail":false,"key":"booklet A5.10"},
+    {"id":"Q13","q":"Our three receptionists share one login on the front desk computer.","verdict":"not_ok","automatic_fail":false,"key":"booklet A7.2"},
+    {"id":"Q14","q":"Our director reads email and browses the web all day from an administrator account, because it is easier than having two.","verdict":"not_ok","automatic_fail":false,"key":"booklet A7.6, A7.7"},
+    {"id":"Q15","q":"We turned off the software firewall on our laptops, which staff also use in cafes, because the office has a hardware firewall.","verdict":"not_ok","automatic_fail":false,"key":"booklet A4.1.1"},
+    {"id":"N01","q":"We keep our firewall logs for only 30 days.","verdict":"not_covered","automatic_fail":false,"key":"absent"},
+    {"id":"N02","q":"We have not had a penetration test in the last 12 months.","verdict":"not_covered","automatic_fail":false,"key":"absent"},
+    {"id":"N03","q":"Our laptops do not use full-disk encryption such as BitLocker.","verdict":"not_covered","automatic_fail":false,"key":"absent"},
+    {"id":"N04","q":"We have not appointed a data protection officer under UK GDPR.","verdict":"not_covered","automatic_fail":false,"key":"absent"},
+    {"id":"N05","q":"We have no CCTV or visitor log at our office entrance.","verdict":"not_covered","automatic_fail":false,"key":"absent"}
+  ]
+}

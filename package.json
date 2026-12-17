@@ -1,0 +1,40 @@
+{
+  "name": "cyber-essentials-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only MCP server that answers from the official Cyber Essentials v3.3 requirements, with exact quotes.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "bin": {
+    "cyber-essentials-mcp": "dist/stdio.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run fetch-source && npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "start:http": "node dist/http.js",
+    "fetch-source": "node scripts/fetch-source.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@modelcontextprotocol/conformance": "^0.2.0",
+    "@types/node": "^26.6.12",
+    "pdfjs-dist": "^6.5.438",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "author": "Muhammad Sohaib Roomi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rumi7911/cyber-essentials-mcp.git"
+  },
+  "homepage": "https://github.com/rumi7911/cyber-essentials-mcp#readme"
+}

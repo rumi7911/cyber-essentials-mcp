@@ -1,0 +1,15 @@
+name: Wrong or missing answer
+description: The server gave a wrong passage, or missed one it should have found.
+labels: [bug]
+body:
+  - type: textarea
+    id: question
+    attributes: { label: What did you ask?, description: Leave out company names and private details. }
+    validations: { required: true }
+  - type: textarea
+    id: got
+    attributes: { label: What came back? }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: What does the official document say?, description: Section and page if you know them. }

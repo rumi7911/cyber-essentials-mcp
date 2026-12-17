@@ -1,0 +1,1101 @@
+{
+ "document": "Cyber Essentials: Requirements for IT Infrastructure v3.3",
+ "version": "3.3",
+ "dated": "April 2026",
+ "publisher": "National Cyber Security Centre (NCSC)",
+ "url": "https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf",
+ "sha256": "45d869083a8199d9012875d0683badf26a8e902996596bedc83776736de16130",
+ "retrieved": "2026-12-17",
+ "licence": "Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+ "passages": [
+  {
+   "id": "NEW#1",
+   "sectionId": "NEW",
+   "section": "What’s new in this version",
+   "part": null,
+   "page": 3,
+   "kind": "text",
+   "text": "• Definition for ‘cloud services’ provided\n• Updated definition for Passwordless Authentication to include FIDO2\n• Definitive statement that cloud services cannot be excluded from scope\n• Software Security Code of Practice introduced in Software Development section\n• Scope criteria no longer refers to ‘untrusted connections'\n• Importance of backing up data is emphasised"
+  },
+  {
+   "id": "A#1",
+   "sectionId": "A",
+   "section": "A. Introducing the technical controls",
+   "part": null,
+   "page": 3,
+   "kind": "text",
+   "text": "We have organised the requirements under five technical controls:\n• 1. Firewalls\n• 2. Secure Configuration\n• 3. Security Update Management\n• 4. User Access Control\n• 5. Malware Protection"
+  },
+  {
+   "id": "A#2",
+   "sectionId": "A",
+   "section": "A. Introducing the technical controls",
+   "part": null,
+   "page": 3,
+   "kind": "text",
+   "text": "As a Cyber Essentials scheme applicant organisation, it's your responsibility to make sure that your organisation meets all the requirements. You might also be required to supply evidence before your Certification Body can award certification at the level for which you’re applying."
+  },
+  {
+   "id": "A#3",
+   "sectionId": "A",
+   "section": "A. Introducing the technical controls",
+   "part": null,
+   "page": 3,
+   "kind": "text",
+   "text": "What you should do first:\n• Establish the boundary of scope for your organisation, and then determine what is in scope within this boundary.\n• Review each of the five technical control themes and the controls they embody as requirements.\n• Take the necessary steps to ensure that your organisation meets every requirement it needs for the scope you have determined."
+  },
+  {
+   "id": "B#1",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 4,
+   "kind": "text",
+   "text": "Applicant refers to the organisation which is seeking certification, or sometimes the individual who is acting as the main point of contact, depending on context"
+  },
+  {
+   "id": "B#2",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 4,
+   "kind": "text",
+   "text": "Cloud service means an on-demand, scalable service, hosted on shared infrastructure, and accessible via the internet. For the purposes of Cyber Essentials, a cloud service will be accessed via an account (which may be credentials issued by your organisation, or an email address used for business purposes), and will store or process data for your organisation"
+  },
+  {
+   "id": "B#3",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 4,
+   "kind": "text",
+   "text": "A corporate VPN is a virtual private network that connects back to your office location, or to a virtual or cloud firewall. You must administer the VPN so that you can apply the firewall controls"
+  },
+  {
+   "id": "B#4",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 4,
+   "kind": "text",
+   "text": "Devices includes all types of hosts, networking equipment, servers, networks, and end user devices such as desktop computers, laptops, thin clients, tablets and smartphones - whether physical or virtual"
+  },
+  {
+   "id": "B#5",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 4,
+   "kind": "text",
+   "text": "Licensed and supported software is software that you have a legal right to use and that a vendor has committed to support by providing regular vulnerability fixes. The vendor must provide the future date when they will stop providing these. (Note that the vendor doesn’t need to have created the software originally, but they must be able to modify the original software to create fixes)"
+  },
+  {
+   "id": "B#6",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 4,
+   "kind": "text",
+   "text": "Multi-Factor Authentication (MFA) is a method of authenticating a user which uses two or more verification factors"
+  },
+  {
+   "id": "B#7",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 4,
+   "kind": "text",
+   "text": "Organisational data includes any electronic data belonging to your organisation, for example, emails, documents, database data, financial data"
+  },
+  {
+   "id": "B#8",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 4,
+   "kind": "text",
+   "text": "Organisational service includes any software applications, cloud applications, cloud services, user interactive desktops and mobile device management (MDM) solutions that your organisation owns or subscribes to. For example: web applications, Microsoft 365, Google Workspace, mobile device management containers, Citrix Desktop, Virtual Desktop solutions or IP telephony"
+  },
+  {
+   "id": "B#9",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 5,
+   "kind": "text",
+   "text": "Passwordless authentication is a method to establish a user's identity that uses a factor other than knowledge. Examples include but are not limited to: FIDO2 authenticators, biometric data, security keys or tokens, one-time codes, QR codes, and push notifications."
+  },
+  {
+   "id": "B#10",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 5,
+   "kind": "text",
+   "text": "Scope means the networks, hardware and software assets, and cloud services that are included in the assessment"
+  },
+  {
+   "id": "B#11",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 5,
+   "kind": "text",
+   "text": "Servers are devices that provide organisational data or services to other devices as part of your organisation’s business"
+  },
+  {
+   "id": "B#12",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 5,
+   "kind": "text",
+   "text": "Software includes operating systems, commercial off-the-shelf applications, extensions, interpreters, scripts, libraries, network software and firewall and router firmware"
+  },
+  {
+   "id": "B#13",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 5,
+   "kind": "text",
+   "text": "A sub-set is part of the organisation whose network is segregated from the rest of the organisation by a firewall or VLAN"
+  },
+  {
+   "id": "B#14",
+   "sectionId": "B",
+   "section": "B. Definitions",
+   "part": null,
+   "page": 5,
+   "kind": "text",
+   "text": "Vulnerability fixes include patches, updates, registry fixes, configuration changes, scripts or any other mechanism approved by the vendor to fix a known vulnerability"
+  },
+  {
+   "id": "C#1",
+   "sectionId": "C",
+   "section": "C. Backing up your data",
+   "part": null,
+   "page": 5,
+   "kind": "text",
+   "text": "Backing up your data is not a technical requirement of Cyber Essentials. However, we highly recommend implementing an appropriate backup solution. Backing up means creating a copy of your information and saving it to another device or to cloud storage (online)."
+  },
+  {
+   "id": "C#2",
+   "sectionId": "C",
+   "section": "C. Backing up your data",
+   "part": null,
+   "page": 5,
+   "kind": "text",
+   "text": "Backing up regularly means you will always have a recent version of your information saved. This will help you recover quicker if your data is lost or stolen."
+  },
+  {
+   "id": "C#3",
+   "sectionId": "C",
+   "section": "C. Backing up your data",
+   "part": null,
+   "page": 5,
+   "kind": "text",
+   "text": "If automatic backups are available, you should consider turning them on. This will regularly save your information into cloud storage, without you having to remember."
+  },
+  {
+   "id": "C#4",
+   "sectionId": "C",
+   "section": "C. Backing up your data",
+   "part": null,
+   "page": 6,
+   "kind": "text",
+   "text": "If you back up your information to a USB stick or an external hard drive, disconnect it from your computer when a backup isn’t being done."
+  },
+  {
+   "id": "D.overview#1",
+   "sectionId": "D.overview",
+   "section": "D. Scope > Overview",
+   "part": null,
+   "page": 6,
+   "kind": "text",
+   "text": "Your assessment and certification should cover the whole of the IT infrastructure used to carry out your organisation’s business, or if necessary, a well-defined and separately managed sub-set. Either way, you must clearly define the scope boundary, namely: the business unit managing it, the network boundary and physical location. You must agree the scope with the Certification Body before assessment begins."
+  },
+  {
+   "id": "D.overview#2",
+   "sectionId": "D.overview",
+   "section": "D. Scope > Overview",
+   "part": null,
+   "page": 6,
+   "kind": "text",
+   "text": "A sub-set can be used to define what is in scope or what is out of scope for your Cyber Essentials certification."
+  },
+  {
+   "id": "D.overview#3",
+   "sectionId": "D.overview",
+   "section": "D. Scope > Overview",
+   "part": null,
+   "page": 6,
+   "kind": "text",
+   "text": "Please note: Organisations that choose a scope which includes their whole IT infrastructure achieve the best protection and maximise their customers' confidence."
+  },
+  {
+   "id": "D.overview#4",
+   "sectionId": "D.overview",
+   "section": "D. Scope > Overview",
+   "part": null,
+   "page": 6,
+   "kind": "text",
+   "text": "Where parts of an organisation’s infrastructure have been excluded from scope, you will need to justify the reason for a partial scope to your assessor."
+  },
+  {
+   "id": "D.overview#5",
+   "sectionId": "D.overview",
+   "section": "D. Scope > Overview",
+   "part": null,
+   "page": 6,
+   "kind": "text",
+   "text": "The requirements apply to all devices and software in scope and which meet any of these conditions:\n• can accept incoming network connections from internet-connected devices\n• can establish outbound connections to devices via the internet\n• control the flow of data between any of the above devices and the internet"
+  },
+  {
+   "id": "D.overview#6",
+   "sectionId": "D.overview",
+   "section": "D. Scope > Overview",
+   "part": null,
+   "page": 7,
+   "kind": "text",
+   "text": "A scope that doesn’t include end-user devices isn’t acceptable."
+  },
+  {
+   "id": "D.overview#7",
+   "sectionId": "D.overview",
+   "section": "D. Scope > Overview",
+   "part": null,
+   "page": 7,
+   "kind": "text",
+   "text": "If your organisation’s data or services are hosted on cloud services, these services must be in scope. Cloud services cannot be excluded from scope."
+  },
+  {
+   "id": "D.assets#1",
+   "sectionId": "D.assets",
+   "section": "D. Scope > Asset management",
+   "part": null,
+   "page": 7,
+   "kind": "text",
+   "text": "Asset management isn’t a specific Cyber Essentials control, but effective asset management can help meet all five controls, so it should be considered as a core security function."
+  },
+  {
+   "id": "D.assets#2",
+   "sectionId": "D.assets",
+   "section": "D. Scope > Asset management",
+   "part": null,
+   "page": 7,
+   "kind": "text",
+   "text": "Most business operations depend on some aspect of asset management, and cyber security shouldn’t be considered in isolation, or as the primary consumer of asset information. These functions include IT operations, financial accounting, managing software licences, procurement and logistics. They may not all need the same information, but there will be overlaps and dependencies between the respective requirements. Integrating and coordinating asset management across your organisation will help reduce or manage any conflicts between these functions."
+  },
+  {
+   "id": "D.assets#3",
+   "sectionId": "D.assets",
+   "section": "D. Scope > Asset management",
+   "part": null,
+   "page": 7,
+   "kind": "text",
+   "text": "Effective asset management doesn’t mean making lists or databases that are never used. It means creating, establishing and maintaining authoritative and accurate information about your assets that enables both day-to-day operations and efficient decision making when you need it. In particular, it will help you track and control devices as they're introduced into your business."
+  },
+  {
+   "id": "D.assets#4",
+   "sectionId": "D.assets",
+   "section": "D. Scope > Asset management",
+   "part": null,
+   "page": 7,
+   "kind": "text",
+   "text": "The NCSC has comprehensive guidance for organisations on asset management."
+  },
+  {
+   "id": "D.assets#5",
+   "sectionId": "D.assets",
+   "section": "D. Scope > Asset management",
+   "part": null,
+   "page": 8,
+   "kind": "text",
+   "text": "Figure 1: Scope of the requirements for IT infrastructure"
+  },
+  {
+   "id": "D.i#1",
+   "sectionId": "D.i",
+   "section": "D. Scope > (i) Bring your own device (BYOD)",
+   "part": null,
+   "page": 8,
+   "kind": "text",
+   "text": "In addition to mobile or remote devices owned by the organisation, user-owned devices which access organisational data or services (as defined above) are in scope. However, all mobile or remote devices used only for the purpose of:\n• native voice applications\n• native text applications\n• multi-factor authentication (MFA) applications are out of scope."
+  },
+  {
+   "id": "D.i#2",
+   "sectionId": "D.i",
+   "section": "D. Scope > (i) Bring your own device (BYOD)",
+   "part": null,
+   "page": 8,
+   "kind": "text",
+   "text": "Traditionally, user devices were managed centrally, which ensured consistency across the organisation. Certifying security controls in this way is more straightforward as there is a standard build or reference."
+  },
+  {
+   "id": "D.i#3",
+   "sectionId": "D.i",
+   "section": "D. Scope > (i) Bring your own device (BYOD)",
+   "part": null,
+   "page": 8,
+   "kind": "text",
+   "text": "BYOD complicates matters, as users are given more freedom to ‘customise’ their experience making consistent implementation of the controls more challenging. Using the organisational data and services definitions to enforce strong access policies should remove some of this ambiguity."
+  },
+  {
+   "id": "D.i#4",
+   "sectionId": "D.i",
+   "section": "D. Scope > (i) Bring your own device (BYOD)",
+   "part": null,
+   "page": 9,
+   "kind": "text",
+   "text": "For further information and advice on the use of BYOD please see the NCSC’s guidance."
+  },
+  {
+   "id": "D.ii#1",
+   "sectionId": "D.ii",
+   "section": "D. Scope > (ii) Home and remote working",
+   "part": null,
+   "page": 9,
+   "kind": "text",
+   "text": "Our default approach is that all corporate or BYOD home/remote working devices used for your organisation’s business are in scope for Cyber Essentials."
+  },
+  {
+   "id": "D.ii#2",
+   "sectionId": "D.ii",
+   "section": "D. Scope > (ii) Home and remote working",
+   "part": null,
+   "page": 9,
+   "kind": "text",
+   "text": "If your organisation gives the home/remote worker a router, that router is then also in scope."
+  },
+  {
+   "id": "D.ii#3",
+   "sectionId": "D.ii",
+   "section": "D. Scope > (ii) Home and remote working",
+   "part": null,
+   "page": 9,
+   "kind": "text",
+   "text": "All other routers are out of scope which means you need to apply Cyber Essentials firewall controls (such as a software firewall) on user devices."
+  },
+  {
+   "id": "D.ii#4",
+   "sectionId": "D.ii",
+   "section": "D. Scope > (ii) Home and remote working",
+   "part": null,
+   "page": 9,
+   "kind": "text",
+   "text": "If the home/remote worker is using a corporate VPN, their internet boundary is on the company firewall or virtual/cloud firewall."
+  },
+  {
+   "id": "D.iii#1",
+   "sectionId": "D.iii",
+   "section": "D. Scope > (iii) Wireless devices",
+   "part": null,
+   "page": 9,
+   "kind": "text",
+   "text": "Wireless devices (including wireless access points) are:\n• in scope if they can communicate with other devices via the internet\n• out of scope if it's not possible for an attacker to attack directly via the internet (the Cyber Essentials scheme isn’t concerned with attacks that can only be launched within the signal range of the wireless device)\n• out of scope if they are part of an ISP router at the home or remote location"
+  },
+  {
+   "id": "D.iv#1",
+   "sectionId": "D.iv",
+   "section": "D. Scope > (iv) Cloud services",
+   "part": null,
+   "page": 9,
+   "kind": "text",
+   "text": "If your organisation’s data or services are hosted on cloud services, these services must be in scope."
+  },
+  {
+   "id": "D.iv#2",
+   "sectionId": "D.iv",
+   "section": "D. Scope > (iv) Cloud services",
+   "part": null,
+   "page": 9,
+   "kind": "text",
+   "text": "For cloud services, the applicant organisation is always responsible for ensuring all controls are implemented, but some of the controls can be implemented by the cloud service provider. Who implements which control depends on the type of cloud service. We consider three different types of cloud service:\n• Infrastructure as a Service (IaaS) – the cloud provider delivers virtual servers and network equipment that, much like physical equipment, your organisation configures and manages. Examples of IaaS include Rackspace, Google Compute Engine, or Amazon EC2\n• Platform as a Service (PaaS) – the cloud provider delivers and manages the underlying infrastructure, and your organisation provides and manages the applications. Examples of PaaS include Azure Web Apps and Amazon Web Services Lambda\n• Software as a Service (SaaS) – the cloud provider delivers applications, and your organisation then configures the services. You must still make sure that the service is configured securely. Examples of SaaS include Microsoft 365, Dropbox and Gmail"
+  },
+  {
+   "id": "D.iv#3",
+   "sectionId": "D.iv",
+   "section": "D. Scope > (iv) Cloud services",
+   "part": null,
+   "page": 10,
+   "kind": "text",
+   "text": "Who implements the controls will vary, depending how the cloud service is designed. The table below explains who might typically be expected to implement each control:"
+  },
+  {
+   "id": "D.iv#4",
+   "sectionId": "D.iv",
+   "section": "D. Scope > (iv) Cloud services",
+   "part": null,
+   "page": 10,
+   "kind": "table",
+   "text": "Table 1: Explanation of who may typically implement each control\nFirewalls: IaaS = Both your organisation and the cloud provider; PaaS = The cloud provider and sometimes also your organisation; SaaS = The cloud provider\nSecure Configuration: IaaS = Both your organisation and the cloud provider; PaaS = Both your organisation and the cloud provider; SaaS = Both your organisation and the cloud provider\nSecurity Update Management: IaaS = Both your organisation and the cloud provider; PaaS = Both your organisation and the cloud provider; SaaS = The cloud provider\nUser Access Control: IaaS = Your organisation; PaaS = Your organisation; SaaS = Your organisation\nMalware Protection: IaaS = Both your organisation and the cloud provider; PaaS = The cloud provider and sometimes also your organisation; SaaS = The cloud provider"
+  },
+  {
+   "id": "D.iv#5",
+   "sectionId": "D.iv",
+   "section": "D. Scope > (iv) Cloud services",
+   "part": null,
+   "page": 11,
+   "kind": "text",
+   "text": "In cases where the cloud provider implements one of the controls on your behalf, you must make sure that the cloud provider has committed to implementing this via contractual clauses or documents referenced by contract, such as security statements or privacy statements. Cloud providers will often explain how they implement security in documents published in their trust centres, referencing a ‘shared responsibility model.’"
+  },
+  {
+   "id": "D.v#1",
+   "sectionId": "D.v",
+   "section": "D. Scope > (v) Accounts used by third parties and managed infrastructure",
+   "part": null,
+   "page": 11,
+   "kind": "text",
+   "text": "All accounts that your organisation owns are in scope, even when those accounts are used by a third party, such as a supplier, contractor or Managed Service Provider (MSP) to manage or support your infrastructure."
+  },
+  {
+   "id": "D.v#2",
+   "sectionId": "D.v",
+   "section": "D. Scope > (v) Accounts used by third parties and managed infrastructure",
+   "part": null,
+   "page": 11,
+   "kind": "text",
+   "text": "If you’re using externally managed services (such as remote administration), you must be able to confirm that the Cyber Essentials technical controls are being met and be able to demonstrate this in your assessment answers."
+  },
+  {
+   "id": "D.vi#1",
+   "sectionId": "D.vi",
+   "section": "D. Scope > (vi) Devices used by third parties",
+   "part": null,
+   "page": 12,
+   "kind": "text",
+   "text": "All end user devices your organisation owns that are loaned to a third party must be included in the assessment scope."
+  },
+  {
+   "id": "D.vi#2",
+   "sectionId": "D.vi",
+   "section": "D. Scope > (vi) Devices used by third parties",
+   "part": null,
+   "page": 12,
+   "kind": "text",
+   "text": "For devices not owned by your organisation, the table below explains what is in and out of scope:"
+  },
+  {
+   "id": "D.vi#3",
+   "sectionId": "D.vi",
+   "section": "D. Scope > (vi) Devices used by third parties",
+   "part": null,
+   "page": 12,
+   "kind": "table",
+   "text": "Table 2: What is in and out of scope for devices not owned by your organisation\nEmployee, Volunteer, Trustee, University research assistant: owned by your organisation = in scope; owned by a third party = N/A; BYOD = in scope\nStudent: owned by your organisation = in scope; owned by a third party = N/A; BYOD = out of scope\nMSP administrator, Third party contractor, Customer: owned by your organisation = in scope; owned by a third party = out of scope; BYOD = out of scope"
+  },
+  {
+   "id": "D.vi#4",
+   "sectionId": "D.vi",
+   "section": "D. Scope > (vi) Devices used by third parties",
+   "part": null,
+   "page": 12,
+   "kind": "text",
+   "text": "For devices out of scope of the assessment, your organisation is still responsible for confirming that the devices interacting with organisational services and data are configured correctly. It's up to you how to achieve this, as it falls outside of the assessment scope."
+  },
+  {
+   "id": "D.vii#1",
+   "sectionId": "D.vii",
+   "section": "D. Scope > (vii) Software development",
+   "part": null,
+   "page": 12,
+   "kind": "text",
+   "text": "Publicly available commercial web applications (rather than apps developed in-house) are in scope by default. Bespoke and custom components of web applications are out of scope. The best way to mitigate vulnerabilities in applications is robust development and testing in line with commercial best practice. See the Software Security Code of Practice for further details."
+  },
+  {
+   "id": "E.1#1",
+   "sectionId": "E.1",
+   "section": "E. Requirements > 1. Firewalls",
+   "part": null,
+   "page": 13,
+   "kind": "text",
+   "text": "Applies to: boundary firewalls, desktop computers, laptops, routers, servers, IaaS, PaaS, SaaS"
+  },
+  {
+   "id": "E.1#2",
+   "sectionId": "E.1",
+   "section": "E. Requirements > 1. Firewalls",
+   "part": "Aim",
+   "page": 13,
+   "kind": "text",
+   "text": "To make sure that only secure and necessary network services can be accessed from the internet."
+  },
+  {
+   "id": "E.1#3",
+   "sectionId": "E.1",
+   "section": "E. Requirements > 1. Firewalls",
+   "part": "Introduction",
+   "page": 13,
+   "kind": "text",
+   "text": "All devices run network services to allow them to communicate with other devices and services. By restricting access to these services, you reduce your exposure to attacks. You can do this using firewalls or network devices with firewall functionality. For cloud services, you can achieve this using data flow policies."
+  },
+  {
+   "id": "E.1#4",
+   "sectionId": "E.1",
+   "section": "E. Requirements > 1. Firewalls",
+   "part": "Introduction",
+   "page": 13,
+   "kind": "text",
+   "text": "A boundary firewall is a network device which can restrict the inbound and outbound network traffic to services on its network of computers and mobile devices. It can help protect against cyber attacks by implementing restrictions, known as ‘firewall rules,’ which can allow or block traffic depending on its source, destination and type of communication protocol."
+  },
+  {
+   "id": "E.1#5",
+   "sectionId": "E.1",
+   "section": "E. Requirements > 1. Firewalls",
+   "part": "Introduction",
+   "page": 13,
+   "kind": "text",
+   "text": "Alternatively, if your organisation doesn't control the network to which a device connects, you must configure a software firewall on the device. This works in the same way as a boundary firewall but only protects the single device on which it’s configured. This approach allows for more tailored rules and means that the rules apply to the device wherever it's used. But you should note that this creates a greater administrative overhead when managing firewall rules."
+  },
+  {
+   "id": "E.1#6",
+   "sectionId": "E.1",
+   "section": "E. Requirements > 1. Firewalls",
+   "part": "Requirements",
+   "page": 14,
+   "kind": "text",
+   "text": "You must protect every device in scope with a correctly configured firewall (or network device with firewall functionality)."
+  },
+  {
+   "id": "E.1#7",
+   "sectionId": "E.1",
+   "section": "E. Requirements > 1. Firewalls",
+   "part": "Requirements",
+   "page": 14,
+   "kind": "text",
+   "text": "Information: Most desktop and laptop operating systems now come with a software firewall pre-installed, we advise that these are turned on in preference to a third-party firewall application."
+  },
+  {
+   "id": "E.1#8",
+   "sectionId": "E.1",
+   "section": "E. Requirements > 1. Firewalls",
+   "part": "Requirements",
+   "page": 14,
+   "kind": "text",
+   "text": "For all firewalls (or network devices with firewall functionality), your organisation must:\n• change default administrative passwords to a strong and unique password (see password-based authentication) – or disable remote administrative access entirely\n• prevent access to the administrative interface (used to manage firewall configuration) from the internet, unless there is a clear and documented business need, and the interface is protected by one of the following controls:\n  • multi-factor authentication (see MFA details below)\n  • an IP allow list that limits access to a small range of trusted addresses combined with a properly managed password authentication approach\n• block unauthenticated inbound connections by default\n• ensure inbound firewall rules are approved and documented by an authorised person, and include the business need in the documentation\n• remove or disable unnecessary firewall rules, when they are no longer needed"
+  },
+  {
+   "id": "E.1#9",
+   "sectionId": "E.1",
+   "section": "E. Requirements > 1. Firewalls",
+   "part": "Requirements",
+   "page": 14,
+   "kind": "text",
+   "text": "Make sure you use a software firewall on devices which are used on untrusted networks, such as public wifi hotspots."
+  },
+  {
+   "id": "E.2#1",
+   "sectionId": "E.2",
+   "section": "E. Requirements > 2. Secure Configuration",
+   "part": null,
+   "page": 15,
+   "kind": "text",
+   "text": "Applies to: servers, desktop computers, laptops, tablets, mobile phones, thin clients, IaaS, PaaS, SaaS"
+  },
+  {
+   "id": "E.2#2",
+   "sectionId": "E.2",
+   "section": "E. Requirements > 2. Secure Configuration",
+   "part": "Aim",
+   "page": 15,
+   "kind": "text",
+   "text": "Ensure that computers and network devices are properly configured to:\n• reduce vulnerabilities\n• provide only the services required to fulfil their role"
+  },
+  {
+   "id": "E.2#3",
+   "sectionId": "E.2",
+   "section": "E. Requirements > 2. Secure Configuration",
+   "part": "Introduction",
+   "page": 15,
+   "kind": "text",
+   "text": "The default configurations of computers and network devices aren’t always secure. Standard out-of-the-box configurations often include one or more weak points such as:\n• an administrative account with a pre-set, publicly known default password or without multi-factor authentication enabled\n• pre-enabled but unnecessary user accounts (sometimes with special access privileges)\n• pre-installed but unnecessary applications or services"
+  },
+  {
+   "id": "E.2#4",
+   "sectionId": "E.2",
+   "section": "E. Requirements > 2. Secure Configuration",
+   "part": "Introduction",
+   "page": 15,
+   "kind": "text",
+   "text": "These default installations can allow attackers to gain unauthorised access to your organisation’s sensitive information."
+  },
+  {
+   "id": "E.2#5",
+   "sectionId": "E.2",
+   "section": "E. Requirements > 2. Secure Configuration",
+   "part": "Introduction",
+   "page": 15,
+   "kind": "text",
+   "text": "But by applying some simple technical controls when installing computers and network devices, you can minimise vulnerabilities and protect against common types of attack."
+  },
+  {
+   "id": "E.2#6",
+   "sectionId": "E.2",
+   "section": "E. Requirements > 2. Secure Configuration",
+   "part": "Computers and network devices",
+   "page": 15,
+   "kind": "text",
+   "text": "Your organisation must proactively manage your computers and network devices. You must regularly:\n• remove and disable unnecessary user accounts (such as guest accounts and administrative accounts that won’t be used)\n• change any default or guessable account passwords (see password-based authentication)\n• remove or disable unnecessary software (including applications, system utilities and network services)\n• disable any auto-run feature which allows file execution without user authorisation (such as when they are downloaded)\n• ensure users are authenticated before allowing them access to organisational data or services\n• ensure appropriate device locking controls (see ‘device unlocking’, below) for users that are physically present"
+  },
+  {
+   "id": "E.2.unlocking#1",
+   "sectionId": "E.2.unlocking",
+   "section": "E. Requirements > 2. Secure Configuration > Device unlocking credentials",
+   "part": null,
+   "page": 16,
+   "kind": "text",
+   "text": "If a device requires a user’s physical presence to access a device’s services (such as logging on to a laptop or unlocking a mobile phone), a credential such as a biometric, password or PIN must be in place before a user can gain access to the services."
+  },
+  {
+   "id": "E.2.unlocking#2",
+   "sectionId": "E.2.unlocking",
+   "section": "E. Requirements > 2. Secure Configuration > Device unlocking credentials",
+   "part": null,
+   "page": 16,
+   "kind": "text",
+   "text": "You must protect your chosen authentication method (which can be biometric authentication, password or PIN) against brute-force attacks. When it's possible to configure, you should apply one of the following:\n• ‘throttling' the rate of attempts, so that the length of time the user must wait between attempts increases with each unsuccessful attempt. You should allow no more than 10 guesses in 5 minutes\n• locking devices after no more than 10 unsuccessful attempts"
+  },
+  {
+   "id": "E.2.unlocking#3",
+   "sectionId": "E.2.unlocking",
+   "section": "E. Requirements > 2. Secure Configuration > Device unlocking credentials",
+   "part": null,
+   "page": 16,
+   "kind": "text",
+   "text": "When the vendor doesn't allow you to configure the above, use the vendor’s default setting."
+  },
+  {
+   "id": "E.2.unlocking#4",
+   "sectionId": "E.2.unlocking",
+   "section": "E. Requirements > 2. Secure Configuration > Device unlocking credentials",
+   "part": null,
+   "page": 16,
+   "kind": "text",
+   "text": "Technical controls must be used to manage the quality of credentials. If credentials are just to unlock a device, use a minimum password or PIN length of at least 6 characters. When the device unlocking credentials are also used for authentication, you must apply the full password requirements to the credentials described in User Access Controls."
+  },
+  {
+   "id": "E.3#1",
+   "sectionId": "E.3",
+   "section": "E. Requirements > 3. Security Update Management",
+   "part": null,
+   "page": 17,
+   "kind": "text",
+   "text": "Applies to: servers, desktop computers, laptops, tablets, mobile phones, firewalls, routers, IaaS, PaaS, SaaS"
+  },
+  {
+   "id": "E.3#2",
+   "sectionId": "E.3",
+   "section": "E. Requirements > 3. Security Update Management",
+   "part": "Aim",
+   "page": 17,
+   "kind": "text",
+   "text": "Ensure that devices and software are not vulnerable to known security issues for which fixes are available."
+  },
+  {
+   "id": "E.3#3",
+   "sectionId": "E.3",
+   "section": "E. Requirements > 3. Security Update Management",
+   "part": "Introduction",
+   "page": 17,
+   "kind": "text",
+   "text": "Any device that runs software can contain security flaws, known as vulnerabilities."
+  },
+  {
+   "id": "E.3#4",
+   "sectionId": "E.3",
+   "section": "E. Requirements > 3. Security Update Management",
+   "part": "Introduction",
+   "page": 17,
+   "kind": "text",
+   "text": "Vulnerabilities are regularly discovered in all sorts of software. Once discovered, malicious individuals or groups move quickly to misuse (or ‘exploit’) vulnerabilities to attack computers and networks."
+  },
+  {
+   "id": "E.3#5",
+   "sectionId": "E.3",
+   "section": "E. Requirements > 3. Security Update Management",
+   "part": "Introduction",
+   "page": 17,
+   "kind": "text",
+   "text": "Product vendors provide fixes for vulnerabilities identified in products that they still support, in the form of patches, security updates, registry fixes, scripts, configuration changes or any other mechanism prescribed by the vendor to fix a known vulnerability. These may be made available to customers immediately or on a regular release schedule (perhaps monthly)."
+  },
+  {
+   "id": "E.3#6",
+   "sectionId": "E.3",
+   "section": "E. Requirements > 3. Security Update Management",
+   "part": "Requirements",
+   "page": 17,
+   "kind": "text",
+   "text": "You must make sure that all software in scope is kept up to date. All software on in-scope devices must:\n• be licensed and supported\n• be removed from devices when it becomes unsupported, or removed from scope by using a defined sub-set that prevents all traffic to or from the internet\n• have automatic updates enabled where possible\n• be updated, including vulnerability fixes, within 14 days* of release, where:\n  • the update fixes vulnerabilities described by the vendor as ‘critical’ or ‘high risk’\n  • the update addresses vulnerabilities with a CVSS v3 base score of 7 or above\n  • there are no details of the level of vulnerabilities that the update fixes provided by the vendor"
+  },
+  {
+   "id": "E.3#7",
+   "sectionId": "E.3",
+   "section": "E. Requirements > 3. Security Update Management",
+   "part": "Requirements",
+   "page": 18,
+   "kind": "text",
+   "text": "Please note: For optimum security we strongly recommend (but it’s not mandatory) that all released updates are applied within 14 days of release."
+  },
+  {
+   "id": "E.3#8",
+   "sectionId": "E.3",
+   "section": "E. Requirements > 3. Security Update Management",
+   "part": "Requirements",
+   "page": 18,
+   "kind": "text",
+   "text": "*It's important that updates are applied as soon as possible. 14 days is considered a reasonable period to be able to implement this requirement. Any longer would constitute a serious security risk while a shorter period may not be practical."
+  },
+  {
+   "id": "E.3#9",
+   "sectionId": "E.3",
+   "section": "E. Requirements > 3. Security Update Management",
+   "part": "Requirements",
+   "page": 18,
+   "kind": "text",
+   "text": "Information: If the vendor uses different terms to describe the severity of vulnerabilities, see the precise definition in the Common Vulnerability Scoring System (CVSS). For the purposes of the Cyber Essentials scheme, ‘critical’ or ‘high risk’ vulnerabilities are those with a CVSS v3 base score of 7 or above, or are identified by the vendor as 'critical or high risk'."
+  },
+  {
+   "id": "E.3#10",
+   "sectionId": "E.3",
+   "section": "E. Requirements > 3. Security Update Management",
+   "part": "Requirements",
+   "page": 18,
+   "kind": "text",
+   "text": "Caution: Some vendors release security updates for multiple issues with differing severity levels as a single update. If such an update covers any ‘critical’ or ‘high risk’ issues then it must be installed within 14 days."
+  },
+  {
+   "id": "E.4#1",
+   "sectionId": "E.4",
+   "section": "E. Requirements > 4. User Access Control",
+   "part": null,
+   "page": 18,
+   "kind": "text",
+   "text": "Applies to: servers, desktop computers, laptops, tablets, mobile phones, IaaS, PaaS, SaaS"
+  },
+  {
+   "id": "E.4#2",
+   "sectionId": "E.4",
+   "section": "E. Requirements > 4. User Access Control",
+   "part": "Aim",
+   "page": 18,
+   "kind": "text",
+   "text": "Ensure that user accounts:\n• are assigned to authorised individuals only\n• provide access to only those applications, computers and networks that the user needs to carry out their role"
+  },
+  {
+   "id": "E.4#3",
+   "sectionId": "E.4",
+   "section": "E. Requirements > 4. User Access Control",
+   "part": "Introduction",
+   "page": 19,
+   "kind": "text",
+   "text": "Every active user account in your organisation facilitates access to devices and applications, and to sensitive business information. By making sure that only authorised individuals have user accounts, and that they're only granted as much access as they need to carry out their role, you reduce the risk of information being stolen or damaged."
+  },
+  {
+   "id": "E.4#4",
+   "sectionId": "E.4",
+   "section": "E. Requirements > 4. User Access Control",
+   "part": "Introduction",
+   "page": 19,
+   "kind": "text",
+   "text": "Compared to normal user accounts, accounts with special access privileges have enhanced access to devices, applications and information. If these accounts are compromised, an attacker could take advantage of their greater access to corrupt information on a large scale, disrupt business processes or gain unauthorised access to other devices in the organisation."
+  },
+  {
+   "id": "E.4#5",
+   "sectionId": "E.4",
+   "section": "E. Requirements > 4. User Access Control",
+   "part": "Introduction",
+   "page": 19,
+   "kind": "text",
+   "text": "Administrative accounts are especially highly privileged, for example. These accounts typically allow the user to:\n• execute software that can make significant and security-related changes to the operating system\n• make changes to the operating system for some or all users\n• create new accounts and allocate privileges"
+  },
+  {
+   "id": "E.4#6",
+   "sectionId": "E.4",
+   "section": "E. Requirements > 4. User Access Control",
+   "part": "Introduction",
+   "page": 19,
+   "kind": "text",
+   "text": "All types of administrators will have this kind of account, including domain administrators and local administrators."
+  },
+  {
+   "id": "E.4#7",
+   "sectionId": "E.4",
+   "section": "E. Requirements > 4. User Access Control",
+   "part": "Introduction",
+   "page": 19,
+   "kind": "text",
+   "text": "This is important because if a user opens a malicious URL or email attachment, the malware would typically be executed with the same privilege level of the user’s account. This is why it’s important to take special care allocating and using privileged accounts."
+  },
+  {
+   "id": "E.4#8",
+   "sectionId": "E.4",
+   "section": "E. Requirements > 4. User Access Control",
+   "part": "Introduction",
+   "page": 19,
+   "kind": "text",
+   "text": "Example: Jody is logged in with an administrative account. If Jody opens a malicious URL or email attachment, any associated malware is likely to acquire administrative privileges. Unfortunately, this is exactly what happens. Using Jody’s administrative privileges, a type of malware known as ransomware encrypts all of the data on the network and then demands a ransom. The ransomware was able to encrypt far more data than would have been possible with standard user privileges, making the problem that much more serious."
+  },
+  {
+   "id": "E.4#9",
+   "sectionId": "E.4",
+   "section": "E. Requirements > 4. User Access Control",
+   "part": "Requirements",
+   "page": 20,
+   "kind": "text",
+   "text": "Your organisation must be in control of your user accounts and the access privileges that allow access to your organisational data and services. It’s important to note that this also includes third party accounts – for example, accounts used by your support services. You also need to understand how user accounts authenticate and manage the authentication accordingly."
+  },
+  {
+   "id": "E.4#10",
+   "sectionId": "E.4",
+   "section": "E. Requirements > 4. User Access Control",
+   "part": "Requirements",
+   "page": 20,
+   "kind": "text",
+   "text": "This means your organisation must:\n• have in place a process to create and approve user accounts\n• authenticate users with unique credentials before granting access to applications or devices\n• remove or disable user accounts when they’re no longer required (for example, when a user leaves the organisation or after a defined period of account inactivity)\n• implement MFA, where available – authentication to cloud services must always use MFA\n• use separate accounts to perform administrative activities only (no emailing, web browsing or other standard user activities that may expose administrative privileges to avoidable risks)\n• remove or disable special access privileges when no longer required (when a member of staff changes role, for example)"
+  },
+  {
+   "id": "E.4.passwordless#1",
+   "sectionId": "E.4.passwordless",
+   "section": "E. Requirements > 4. User Access Control > Passwordless authentication",
+   "part": null,
+   "page": 20,
+   "kind": "text",
+   "text": "Passwordless authentication is a method of verifying identity without using traditional passwords."
+  },
+  {
+   "id": "E.4.passwordless#2",
+   "sectionId": "E.4.passwordless",
+   "section": "E. Requirements > 4. User Access Control > Passwordless authentication",
+   "part": null,
+   "page": 20,
+   "kind": "text",
+   "text": "Common examples of passwordless authentication include:\n• Passkeys: Passwordless login technology based on public-key cryptography used to securely authenticate a user. This includes FIDO2 authenticators which are considered as Passkeys. FIDO2 authenticators are regarded as MFA because user authentication is performed. FIDO2 is a set of standards that define cryptographic authentication using public key credentials and protocols to provide more secure alternatives to passwords for accessing online services\n• Biometric authentication: Uses biological traits of the user such as fingerprints or facial features to confirm their identity\n• Security keys or tokens: Physical hardware devices such as USB security keys or smart cards\n• Push notifications: A prompt on a smartphone to approve or deny a login attempt\n• One-time codes: Temporary codes are sent via email, SMS, or a mobile app"
+  },
+  {
+   "id": "E.4.passwordless#3",
+   "sectionId": "E.4.passwordless",
+   "section": "E. Requirements > 4. User Access Control > Passwordless authentication",
+   "part": null,
+   "page": 21,
+   "kind": "text",
+   "text": "This helps to avoid many of the problems with traditional passwords which can be forgotten, stolen, or brute-forced."
+  },
+  {
+   "id": "E.4.mfa#1",
+   "sectionId": "E.4.mfa",
+   "section": "E. Requirements > 4. User Access Control > Multi-factor authentication (MFA)",
+   "part": null,
+   "page": 21,
+   "kind": "text",
+   "text": "As well as providing an extra layer of security for passwords that aren’t protected by the other technical controls, you should always use multi-factor authentication to give administrative accounts extra security, and accounts that are accessible from the internet."
+  },
+  {
+   "id": "E.4.mfa#2",
+   "sectionId": "E.4.mfa",
+   "section": "E. Requirements > 4. User Access Control > Multi-factor authentication (MFA)",
+   "part": null,
+   "page": 21,
+   "kind": "text",
+   "text": "The password element of the multi-factor authentication approach must have a password length of at least 8 characters, with no maximum length restrictions."
+  },
+  {
+   "id": "E.4.mfa#3",
+   "sectionId": "E.4.mfa",
+   "section": "E. Requirements > 4. User Access Control > Multi-factor authentication (MFA)",
+   "part": null,
+   "page": 21,
+   "kind": "text",
+   "text": "There are four types of additional factor to consider:\n• a managed/enterprise device\n• an app on a trusted device\n• a physically separate token\n• a known or trusted account"
+  },
+  {
+   "id": "E.4.mfa#4",
+   "sectionId": "E.4.mfa",
+   "section": "E. Requirements > 4. User Access Control > Multi-factor authentication (MFA)",
+   "part": null,
+   "page": 21,
+   "kind": "text",
+   "text": "Additional factors should be chosen so that they are usable and accessible. You might need to carry out user testing to decide what is best for your users. For more information see NCSC’s guidance on MFA."
+  },
+  {
+   "id": "E.4.mfa#5",
+   "sectionId": "E.4.mfa",
+   "section": "E. Requirements > 4. User Access Control > Multi-factor authentication (MFA)",
+   "part": null,
+   "page": 21,
+   "kind": "text",
+   "text": "Information: SMS is not the most secure type of MFA but still offers a huge advantage over not using any MFA at all. Any multi-factor authentication is better than not having it at all. However, if there are alternatives available that will work for your situation, we recommend you use these instead of SMS."
+  },
+  {
+   "id": "E.4.passwords#1",
+   "sectionId": "E.4.passwords",
+   "section": "E. Requirements > 4. User Access Control > Password-based authentication",
+   "part": null,
+   "page": 22,
+   "kind": "text",
+   "text": "All user accounts require the user to authenticate."
+  },
+  {
+   "id": "E.4.passwords#2",
+   "sectionId": "E.4.passwords",
+   "section": "E. Requirements > 4. User Access Control > Password-based authentication",
+   "part": null,
+   "page": 22,
+   "kind": "text",
+   "text": "Where authentication is carried out using a password, you should put in place the following protective measures:\n• Passwords are protected against brute-force password guessing by implementing at least one of:\n  • multi-factor authentication (see above)\n  • ‘throttling' the rate of attempts, so that the length of time the user must wait between attempts increases with each unsuccessful attempt. You should allow no more than 10 guesses in 5 minutes\n  • locking devices after no more than 10 unsuccessful attempts\n• Use technical controls to manage the quality of passwords. This will include one of the following:\n  • Using multi-factor authentication (see above)\n  • A minimum password length of at least 12 characters, with no maximum length restrictions\n  • A minimum password length of at least 8 characters, with no maximum length restrictions and use automatic blocking of common passwords using a deny list\n• Support users to choose unique passwords for their work accounts by:\n  • educating people about avoiding common passwords, such as a pet's name, common keyboard patterns or passwords they have used elsewhere. This could include teaching people to use the password generator feature built into some password managers\n  • encouraging people to choose longer passwords by promoting the use of multiple words (a minimum of three) to create a password (such as the NCSC’s guidance on using three random words)\n  • providing usable secure storage for passwords (for example a password manager or secure locked cabinet) with clear information about how and when it can be used\n  • not enforcing regular password expiry\n  • not enforcing password complexity requirements"
+  },
+  {
+   "id": "E.4.passwords#3",
+   "sectionId": "E.4.passwords",
+   "section": "E. Requirements > 4. User Access Control > Password-based authentication",
+   "part": null,
+   "page": 23,
+   "kind": "text",
+   "text": "You should also make sure there is an established process in place to change passwords promptly if you know or suspect a password or account has been compromised."
+  },
+  {
+   "id": "E.5#1",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": null,
+   "page": 23,
+   "kind": "text",
+   "text": "Applies to: Servers, desktop computers, laptops, tablets, mobile phones, IaaS, PaaS, SaaS"
+  },
+  {
+   "id": "E.5#2",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": "Aim",
+   "page": 23,
+   "kind": "text",
+   "text": "To restrict execution of known malware and untrusted software, from causing damage or accessing data."
+  },
+  {
+   "id": "E.5#3",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": "Introduction",
+   "page": 23,
+   "kind": "text",
+   "text": "Malware, such as computer viruses, worms and ransomware, is software that has been written and distributed deliberately to perform malicious actions. Potential sources include: malicious email attachments, downloads (including those from application stores), and direct installation of unauthorised software."
+  },
+  {
+   "id": "E.5#4",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": "Introduction",
+   "page": 23,
+   "kind": "text",
+   "text": "If a system is infected, your organisation is likely to suffer from problems like malfunctioning systems, data loss, or onward infection that goes unseen until it causes harm elsewhere."
+  },
+  {
+   "id": "E.5#5",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": "Introduction",
+   "page": 23,
+   "kind": "text",
+   "text": "You can largely avoid the potential for harm by:\n• preventing malware from being delivered to devices\n• preventing malware from running on devices"
+  },
+  {
+   "id": "E.5#6",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": "Introduction",
+   "page": 23,
+   "kind": "text",
+   "text": "Example: Acme Corporation implements code signing alongside a rule that allows only vetted applications from the device application store to execute on devices. Unsigned and unapproved applications will not run on devices. The fact that users can only install trusted (allow-listed) applications leads to a reduced risk of malware infection."
+  },
+  {
+   "id": "E.5#7",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": "Requirements",
+   "page": 24,
+   "kind": "text",
+   "text": "You must make sure that a malware protection mechanism is active on all devices in scope. For each device, you must use at least one of the options listed below. In most modern products these options are built into the software supplied. Alternatively, you can purchase products from a third-party provider. In all cases the software must be active, kept up to date in accordance with the vendor’s instructions, and configured to work as detailed below:"
+  },
+  {
+   "id": "E.5#8",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": "Requirements",
+   "page": 24,
+   "kind": "text",
+   "text": "Anti-malware software (option for in scope devices running Windows or MacOS including servers, desktop computers, laptops)"
+  },
+  {
+   "id": "E.5#9",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": "Requirements",
+   "page": 24,
+   "kind": "text",
+   "text": "If you use anti-malware software to protect your device it must be configured to:\n• be updated in line with vendor recommendations\n• prevent malware from running\n• prevent the execution of malicious code\n• prevent connections to malicious websites over the internet"
+  },
+  {
+   "id": "E.5#10",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": "Requirements",
+   "page": 24,
+   "kind": "text",
+   "text": "Application allow listing (option for all in scope devices)"
+  },
+  {
+   "id": "E.5#11",
+   "sectionId": "E.5",
+   "section": "E. Requirements > 5. Malware Protection",
+   "part": "Requirements",
+   "page": 24,
+   "kind": "text",
+   "text": "Only approved applications, restricted by code signing, are allowed to execute on devices. You must:\n• actively approve such applications before deploying them to devices\n• maintain a current list of approved applications, users must not be able to install any application that is unsigned or has an invalid signature"
+  },
+  {
+   "id": "F#1",
+   "sectionId": "F",
+   "section": "F. Further guidance",
+   "part": "Zero trust and Cyber Essentials",
+   "page": 25,
+   "kind": "text",
+   "text": "Network architecture is changing. More services are moving to the cloud and use of Software as a Service (SaaS) continues to grow."
+  },
+  {
+   "id": "F#2",
+   "sectionId": "F",
+   "section": "F. Further guidance",
+   "part": "Zero trust and Cyber Essentials",
+   "page": 25,
+   "kind": "text",
+   "text": "At the same time, many organisations are embracing flexible working, which means lots of different device types may connect to your systems from many locations. It's also increasingly common for organisations to share data with their partners and guest users, which requires more granular access control policies."
+  },
+  {
+   "id": "F#3",
+   "sectionId": "F",
+   "section": "F. Further guidance",
+   "part": "Zero trust and Cyber Essentials",
+   "page": 25,
+   "kind": "text",
+   "text": "Zero trust architecture is designed to cope with these changing conditions by enabling an improved user experience for remote access and data sharing."
+  },
+  {
+   "id": "F#4",
+   "sectionId": "F",
+   "section": "F. Further guidance",
+   "part": "Zero trust and Cyber Essentials",
+   "page": 25,
+   "kind": "text",
+   "text": "A zero trust architecture is an approach to system design where inherent trust in the network is removed. Instead the network is assumed to be hostile, and each access request is verified based on an access policy. Confidence in a request is achieved by building context, which relies on strong authentication, authorisation, device health, and value of the data being accessed."
+  },
+  {
+   "id": "F#5",
+   "sectionId": "F",
+   "section": "F. Further guidance",
+   "part": "Zero trust and Cyber Essentials",
+   "page": 25,
+   "kind": "text",
+   "text": "As organisations move towards zero trust architecture models, we have considered it in this context, and are confident that implementing the technical controls doesn't prevent you using a zero trust architecture as defined by the NCSC guidance."
+  }
+ ]
+}

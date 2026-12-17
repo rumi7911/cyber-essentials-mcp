@@ -1,0 +1,15 @@
+{
+  "note": "Marking rules are set by IASME, not by the NCSC document. They are described in our own words with a link, because IASME's text is not under the Open Government Licence.",
+  "appliesFrom": "Assessment accounts created after 26 April 2026",
+  "checked": "2026-12-17",
+  "sources": {
+    "booklet": { "title": "IASME question set booklet (Danzell) v16.3, May 2026", "url": "https://iasme.co.uk/wp-content/uploads/sites/2/confluence/2653028559/CE-2026_Danzell-Question-Set-v16-3.pdf" },
+    "update": { "title": "IASME: Changes to Cyber Essentials for April 2026", "url": "https://iasme.co.uk/articles/important-update-changes-to-cyber-essentials-for-april-2026/" }
+  },
+  "rules": [
+    { "fact": "mfa_on_for_all_cloud_admins", "question": "A7.16", "source": "booklet", "rule": "Every administrator of every cloud service that offers MFA must use it. This includes MFA that costs extra. Answering no fails the assessment.", "passageId": "E.4#10", "quote": "implement MFA, where available – authentication to cloud services must always use MFA" },
+    { "fact": "mfa_on_for_all_cloud_users", "question": "A7.17 (and A7.15)", "source": "booklet", "rule": "Every ordinary user of every cloud service that offers MFA must use it. This includes MFA that costs extra. Answering no fails the assessment, and so does listing a service as having no MFA when it does.", "passageId": "E.4#10", "quote": "implement MFA, where available – authentication to cloud services must always use MFA" },
+    { "fact": "os_and_firmware_critical_updates_within_14_days", "question": "A6.4", "source": "booklet", "rule": "Critical and high-risk updates for operating systems, and for router and firewall firmware, must always be installed within 14 days of release. Answering no is an automatic fail.", "passageId": "E.3#6", "quote": "be updated, including vulnerability fixes, within 14 days* of release" },
+    { "fact": "application_critical_updates_within_14_days", "question": "A6.5", "source": "booklet", "rule": "Critical and high-risk updates for applications, including their extensions, must always be installed within 14 days of release. Answering no is an automatic fail.", "passageId": "E.3#6", "quote": "be updated, including vulnerability fixes, within 14 days* of release" }
+  ]
+}

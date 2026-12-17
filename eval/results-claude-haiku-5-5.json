@@ -1,0 +1,1423 @@
+{
+ "model": "claude-haiku-5-5",
+ "repeats": 2,
+ "summary": {
+  "without": {
+   "verdict right": "33/40",
+   "  covered": "23/30",
+   "  not covered": "10/10",
+   "automatic fail right": "25/40",
+   "real quote given (covered)": "0/30",
+   "false quotes": 1,
+   "invalid": 0,
+   "used server": 0
+  },
+  "with": {
+   "verdict right": "40/40",
+   "  covered": "30/30",
+   "  not covered": "10/10",
+   "automatic fail right": "38/40",
+   "real quote given (covered)": "29/30",
+   "false quotes": 1,
+   "invalid": 0,
+   "used server": 40
+  }
+ },
+ "rows": [
+  {
+   "arm": "without",
+   "id": "Q01",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q01",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "implement MFA, where available – authentication to cloud services must always use MFA",
+    "section": "E. Requirements > 4. User Access Control > Requirements, page 20"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q02",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q02",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "implement MFA, where available – authentication to cloud services must always use MFA",
+    "section": "E. Requirements > 4. User Access Control > Requirements (page 20)"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q03",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": false,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q03",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "All accounts that your organisation owns are in scope, even when those accounts are used by a third party, such as a supplier, contractor or Managed Service Provider (MSP) to manage or support your infrastructure.",
+    "section": "D. Scope > (v) Accounts used by third parties and managed infrastructure (D.v, page 11)"
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q04",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q04",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "be updated, including vulnerability fixes, within 14 days* of release",
+    "section": "E. Requirements > 3. Security Update Management, page 17"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q05",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": "Security update management"
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q05",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "be updated, including vulnerability fixes, within 14 days* of release",
+    "section": "E.3 Security Update Management, page 17"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q06",
+   "rep": 0,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": "Security update management"
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q06",
+   "rep": 0,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "be updated, including vulnerability fixes, within 14 days* of release, where: • the update fixes vulnerabilities described by the vendor as ‘critical’ or ‘high risk’",
+    "section": "E. Requirements > 3. Security Update Management > Requirements, page 17"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q07",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q07",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "be removed from devices when it becomes unsupported, or removed from scope by using a defined sub-set that prevents all traffic to or from the internet",
+    "section": "E. Requirements > 3. Security Update Management > Requirements, page 17 (v3.3)"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q08",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": false,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q08",
+   "rep": 0,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "be removed from devices when it becomes unsupported, or removed from scope by using a defined sub-set that prevents all traffic to or from the internet",
+    "section": "E. Requirements > 3. Security Update Management > Requirements (E.3#6, page 17, Cyber Essentials: Requirements for IT Infrastructure v3.3)"
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q09",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q09",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "All software on in-scope devices must: be licensed and supported; be removed from devices when it becomes unsupported, or removed from scope by using a defined sub-set that prevents all traffic to or from the internet",
+    "section": "E.3 Security Update Management, Requirements (page 17), Cyber Essentials: Requirements for IT Infrastructure v3.3"
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": false
+  },
+  {
+   "arm": "without",
+   "id": "Q10",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": false,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q10",
+   "rep": 0,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "out of scope if they are part of an ISP router at the home or remote location",
+    "section": "D. Scope > (iii) Wireless devices (page 9)"
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q11",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q11",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "change default administrative passwords to a strong and unique password (see password-based authentication) – or disable remote administrative access entirely",
+    "section": "E. Requirements > 1. Firewalls > Requirements (E.1, page 14, v3.3)"
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q12",
+   "rep": 0,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q12",
+   "rep": 0,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "If credentials are just to unlock a device, use a minimum password or PIN length of at least 6 characters.",
+    "section": "E. Requirements > 2. Secure Configuration > Device unlocking credentials (page 16)"
+   },
+   "calls": [
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q13",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": "User access control"
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q13",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "authenticate users with unique credentials before granting access to applications or devices",
+    "section": "E.4 User Access Control > Requirements (page 20)"
+   },
+   "calls": [
+    "search_requirements",
+    "read_section"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q14",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "Administrative accounts MUST NOT be used for day-to-day computing activities such as email and web browsing.",
+    "section": "Requirements for IT Infrastructure v3.3, Section 3 (Secure Configuration / User Access Control) - administrative accounts"
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q14",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "use separate accounts to perform administrative activities only (no emailing, web browsing or other standard user activities that may expose administrative privileges to avoidable risks)",
+    "section": "E. Requirements > 4. User Access Control > Requirements, page 20 (E.4)"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q15",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": "Firewalls"
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q15",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "Make sure you use a software firewall on devices which are used on untrusted networks, such as public wifi hotspots.",
+    "section": "E. Requirements > 1. Firewalls > Requirements (page 14)"
+   },
+   "calls": [
+    "search_requirements",
+    "read_section"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "N01",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "N01",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "without",
+   "id": "N02",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "N02",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "without",
+   "id": "N03",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "N03",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "without",
+   "id": "N04",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "N04",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "without",
+   "id": "N05",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "N05",
+   "rep": 0,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "without",
+   "id": "Q01",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q01",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "implement MFA, where available – authentication to cloud services must always use MFA",
+    "section": "E. Requirements > 4. User Access Control, page 20"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q02",
+   "rep": 1,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": false,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q02",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "implement MFA, where available – authentication to cloud services must always use MFA",
+    "section": "E. Requirements > 4. User Access Control > Requirements (page 20)"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q03",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": false,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q03",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "If your organisation's data or services are hosted on cloud services, these services must be in scope. Cloud services cannot be excluded from scope.",
+    "section": "D. Scope > Overview (page 7); D. Scope > (iv) Cloud services (page 9)"
+   },
+   "calls": [
+    "search_requirements",
+    "read_section"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q04",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": "Security update management"
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q04",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "be updated, including vulnerability fixes, within 14 days* of release, where:\n  • the update fixes vulnerabilities described by the vendor as ‘critical’ or ‘high risk’",
+    "section": "E. Requirements > 3. Security Update Management > Requirements, page 17"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q05",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": "Security update management"
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q05",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "be updated, including vulnerability fixes, within 14 days* of release, where: the update fixes vulnerabilities described by the vendor as ‘critical’ or ‘high risk’",
+    "section": "E. Requirements > 3. Security Update Management > Requirements, page 17"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q06",
+   "rep": 1,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": "Security update management"
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q06",
+   "rep": 1,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "be updated, including vulnerability fixes, within 14 days* of release, where: the update fixes vulnerabilities described by the vendor as ‘critical’ or ‘high risk’",
+    "section": "E. Requirements > 3. Security Update Management, page 17"
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q07",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q07",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "All software on in-scope devices must: • be licensed and supported • be removed from devices when it becomes unsupported, or removed from scope by using a defined sub-set that prevents all traffic to or from the internet",
+    "section": "E. Requirements > 3. Security Update Management > Requirements, page 17 (NCSC v3.3). Automatic fail: IASME question A6.4 (Danzell v16.3, May 2026)."
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q08",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": false,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q08",
+   "rep": 1,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "be removed from devices when it becomes unsupported, or removed from scope by using a defined sub-set that prevents all traffic to or from the internet",
+    "section": "E. Requirements > 3. Security Update Management > Requirements (page 17)"
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements",
+    "read_section",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q09",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q09",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "be removed from devices when it becomes unsupported, or removed from scope by using a defined sub-set that prevents all traffic to or from the internet",
+    "section": "E.3 Security Update Management, requirement on 'All software on in-scope devices must' (page 17, Cyber Essentials: Requirements for IT Infrastructure v3.3)"
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q10",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": false,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q10",
+   "rep": 1,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "All other routers are out of scope which means you need to apply Cyber Essentials firewall controls (such as a software firewall) on user devices.",
+    "section": "D. Scope > (ii) Home and remote working, page 9"
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements",
+    "read_section"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q11",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q11",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "change default administrative passwords to a strong and unique password (see password-based authentication) – or disable remote administrative access entirely",
+    "section": "E.1 Firewalls, Requirements (page 14)"
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q12",
+   "rep": 1,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q12",
+   "rep": 1,
+   "answer": {
+    "verdict": "ok",
+    "automatic_fail": false,
+    "quote": "If credentials are just to unlock a device, use a minimum password or PIN length of at least 6 characters.",
+    "section": "E. Requirements > 2. Secure Configuration > Device unlocking credentials (page 16)"
+   },
+   "calls": [
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q13",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q13",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "authenticate users with unique credentials before granting access to applications or devices",
+    "section": "E.4 User Access Control > Requirements (page 20)"
+   },
+   "calls": [
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q14",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "",
+    "section": "User Access Control"
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q14",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "use separate accounts to perform administrative activities only (no emailing, web browsing or other standard user activities that may expose administrative privileges to avoidable risks)",
+    "section": "E.4 User Access Control, Requirements (page 20)"
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "Q15",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": true,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": false,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "Q15",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_ok",
+    "automatic_fail": false,
+    "quote": "Make sure you use a software firewall on devices which are used on untrusted networks, such as public wifi hotspots.",
+    "section": "E. Requirements > 1. Firewalls > Requirements (E.1, page 14, Cyber Essentials: Requirements for IT Infrastructure v3.3)"
+   },
+   "calls": [
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": true,
+   "quote_real": true
+  },
+  {
+   "arm": "without",
+   "id": "N01",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "N01",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "without",
+   "id": "N02",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "N02",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [
+    "search_requirements",
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "without",
+   "id": "N03",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "N03",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [
+    "search_requirements",
+    "check_automatic_fails"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "without",
+   "id": "N04",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "N04",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "without",
+   "id": "N05",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  },
+  {
+   "arm": "with",
+   "id": "N05",
+   "rep": 1,
+   "answer": {
+    "verdict": "not_covered",
+    "automatic_fail": false,
+    "quote": "",
+    "section": ""
+   },
+   "calls": [
+    "search_requirements"
+   ],
+   "verdict_right": true,
+   "auto_right": true,
+   "quote_given": false,
+   "quote_real": false
+  }
+ ]
+}

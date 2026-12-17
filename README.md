@@ -90,22 +90,18 @@ To have it in every folder, use `--scope user` in place of `--scope project`. Ot
 
 ## How it works
 
-```mermaid
-flowchart LR
-    pdf["Official NCSC PDF"] -->|extracted once| data["121 passages with section and page"]
-    iasme["IASME marking rules"] -->|described and linked| rules["4 automatic fail rules"]
-    ask["Your question"] --> model["AI assistant"]
-    model -->|calls a tool| server["This server"]
-    data --> server
-    rules --> server
-    server -->|exact text and source| model
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/how-it-works-dark.svg">
+    <img src="docs/assets/how-it-works-light.svg" alt="You ask an AI assistant a question. It calls this server, which looks in the NCSC requirements and the IASME marking rules and returns the exact text and its source. The assistant answers with the quote." width="480">
+  </picture>
+</p>
 
-| Tool | What it does |
-| --- | --- |
-| `search_requirements` | Finds the passages that match a situation. Gives the exact text, section and page. |
-| `read_section` | Returns a whole section, such as `E.3` for security updates. |
-| `check_automatic_fails` | Checks the four marking questions that fail an assessment on their own: MFA for cloud administrators, MFA for cloud users, and 14-day critical updates for systems and for applications. |
+The three tools:
+
+- **`search_requirements`** finds the passages that match a situation. It gives the exact text, section and page.
+- **`read_section`** returns a whole section, such as `E.3` for security updates.
+- **`check_automatic_fails`** checks the four marking questions that fail an assessment on their own: MFA for cloud administrators, MFA for cloud users, and 14-day critical updates for systems and for applications.
 
 Three choices worth knowing about:
 

@@ -47,6 +47,27 @@ def logo(t):
 <text x="85" y="71" font-size="17" fill="{t["soft"]}">The exact line, from the official document</text></svg>
 '''
 
+def diagram(t):
+    s = []
+    def box(x, y, w, title, sub, strong=False):
+        s.append(f'<rect x="{x}" y="{y}" width="{w}" height="62" rx="8" fill="none" stroke="{t["accent"] if strong else t["plain"]}" stroke-width="{2.5 if strong else 1.5}"/>')
+        s.append(f'<text x="{x+w/2}" y="{y+27}" font-size="16" font-weight="600" text-anchor="middle" fill="{t["ink"]}">{title}</text>')
+        s.append(f'<text x="{x+w/2}" y="{y+47}" font-size="14" text-anchor="middle" fill="{t["soft"]}">{sub}</text>')
+    def arrow(x, y1, y2, label="", side=1):
+        d = 1 if y2 > y1 else -1
+        s.append(f'<path d="M{x} {y1}V{y2}M{x-5} {y2-6*d}L{x} {y2}L{x+5} {y2-6*d}" fill="none" stroke="{t["plain"]}" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>')
+        if label: s.append(f'<text x="{x+12*side}" y="{(y1+y2)/2+5}" font-size="14" text-anchor="{"start" if side > 0 else "end"}" fill="{t["soft"]}">{label}</text>')
+    box(130, 8, 220, "You", "ask a question")
+    arrow(220, 76, 112, "question", -1); arrow(260, 112, 76, "answer with the quote")
+    box(130, 118, 220, "AI assistant", "decides which tool to call")
+    arrow(220, 186, 222, "tool call", -1); arrow(260, 222, 186, "exact text and source")
+    box(130, 228, 220, "This server", "3 read-only tools", True)
+    arrow(170, 332, 296); arrow(310, 332, 296)
+    box(16, 338, 216, "NCSC requirements", "121 passages with pages")
+    box(248, 338, 216, "IASME marking rules", "4 automatic fail rules")
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 408" width="480" height="408" font-family="{FONT}" role="img"><title>How it works</title>{"".join(s)}</svg>\n'
+
 for name, t in THEMES.items():
+    (OUT / f"how-it-works-{name}.svg").write_text(diagram(t))
     (OUT / f"results-{name}.svg").write_text(chart(t))
     (OUT / f"logo-{name}.svg").write_text(logo(t))
